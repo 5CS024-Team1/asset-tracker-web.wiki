@@ -3,8 +3,8 @@
 * [Visual Studio Code](https://code.visualstudio.com/)
 * Optional: [GitKraken](https://www.gitkraken.com/)
 * [Node JS](https://nodejs.org/en/)
-* [PHP](https://www.php.net/)
-* [XAMPP](https://www.apachefriends.org/index.html)
+* Backend: [PHP](https://www.php.net/)
+* Database: [XAMPP](https://www.apachefriends.org/index.html)
 
 Install all programs above first. Then follow these steps
 
