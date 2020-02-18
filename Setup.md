@@ -12,5 +12,13 @@ Install all programs above first. Then follow these steps
 - Open the folder in Visual Studio Code. 
 - Open a terminal and run `npm install` to install any missing components for development.
 - Run `npm start` to start the ReactJS portion of the web app.
-- Open a new terminal and run `start_php.bat` to run the `/api/` part of the app
 - Navigate to `localhost:3000` to view the web app
+
+### Enabling the Backend API
+
+- Open a new terminal inside Visual Studio Code 
+- Type and run `start_php.bat` to enable the `/api/` portion
+
+### Enabling Database Usage
+
+- Use XAMPP (ToDo)
