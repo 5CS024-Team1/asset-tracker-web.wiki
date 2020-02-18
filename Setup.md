@@ -21,4 +21,12 @@ Install all programs above first. Then follow these steps
 
 ### Enabling Database Usage
 
-- Use XAMPP (ToDo)
+- Download and install XAMPP
+- Open "Xampp-control.exe"
+- Click 'Config'  button for 'Apache' and edit the "PHP (php.ini)" file
+- Remove the `;` from the start of the lines to match the image below and then save and close the text file
+- Click 'Start' buttons on MySQL and Apache.
+    - Note: You only need to start Apache if you wish to edit the SQL database
+- Go to `localhost:8080/phpmyadmin/` to edit the MySQL databases
+
+![](https://i.imgur.com/721lXxq.png)
