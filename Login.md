@@ -5,6 +5,6 @@ Username: AD1
 Password: password
 ```
 ```
-Username: 1
+Username: USR1
 Password: password1
 ```
