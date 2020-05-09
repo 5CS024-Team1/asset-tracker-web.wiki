@@ -6,7 +6,7 @@ Password: password
 ```
 ```
 Username: MGMT1
-Password: password123
+Password: password
 ```
 ```
 Username: STF3
